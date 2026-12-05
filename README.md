@@ -1,10 +1,6 @@
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=Al_5ocbJRWk">
-    <img src="./octane-console-xl.gif" width="100%" alt="Sanjey Manian's Side A. A spinning vinyl record on a spotlighted monochrome console with an animated tonearm and equalizer. Open Somewhere to Fly by Kid Cudi and Don Toliver on YouTube." />
-  </a>
+  <img src="./octane-console-xl.gif" width="100%" alt="Sanjey Manian's Side A. A spinning vinyl record on a spotlighted monochrome console with an animated tonearm and equalizer." />
 </p>
-
-<p align="center"><a href="https://www.youtube.com/watch?v=Al_5ocbJRWk">▶ Somewhere to Fly · Kid Cudi &amp; Don Toliver</a></p>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
 
