@@ -1,4 +1,6 @@
-<h1 align="center">👾 Sanjey Manian</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,55:17416C,100:287BB5&amp;height=185&amp;section=header&amp;text=Hi%2C%20I%27m%20Sanjey&amp;fontColor=EAF6FF&amp;fontSize=48&amp;animation=fadeIn&amp;fontAlignY=39" alt="Hi, I'm Sanjey" width="100%" />
+</p>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
 
@@ -14,20 +16,7 @@
 
 ---
 
-## 👾 Select a project
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NHL_Project-205B80?style=for-the-badge" alt="🏒 NHL Project" />
-  <a href="https://datamine.purdue.edu/"><img src="https://img.shields.io/badge/Data_Mine-At_Purdue-955315?style=for-the-badge" alt="⛏️ Data Mine at Purdue" /></a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/FitsLikeMine-913965?style=for-the-badge" alt="👕 FitsLikeMine" />
-  <a href="https://github.com/Sourpatchdurpy/aMuse-Us"><img src="https://img.shields.io/badge/aMuse_Us-HackTX_2026-167467?style=for-the-badge" alt="🕵️ aMuse Us" /></a>
-</p>
-
-**aMuse Us** · An AI impostor is hiding in the group chat. Can you vote it out? [Play aMuse Us](https://amuse-us.tech)
-
-## My project backlog starts with a complaint
+## About me
 
 If I catch myself doing the same annoying thing twice, there’s a good chance it ends up in my project backlog. I’m a CS student at the University of Texas at Dallas, and everyday problems are where most of my ideas start.
 
@@ -37,9 +26,16 @@ If I catch myself doing the same annoying thing twice, there’s a good chance i
   <img src="https://img.shields.io/badge/Data_Engineering-205B80?style=for-the-badge" alt="Data engineering &amp; scalable backends" />
 </p>
 
-**Looking for a teammate?** I’m up for hackathons and open-source projects. Ask me about Python, Java, C++, AI, or data engineering.
 
-## 🧰 What I reach for
+
+## Featured projects
+
+| Projects | Projects |
+| :--- | :--- |
+| **🏒 NHL Project**<br>Hockey project | **⛏️ Data Mine**<br>My work with [The Data Mine at Purdue](https://datamine.purdue.edu/) |
+| **👕 FitsLikeMine** | **🕵️ aMuse Us**<br>An AI impostor is hiding in the group chat. Built at HackTX 2026.<br>[Source](https://github.com/Sourpatchdurpy/aMuse-Us) · [Play](https://amuse-us.tech) |
+
+## Tech stack
 
 <p align="center"><strong>Languages</strong><br />
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="44" height="44" alt="" />
@@ -93,10 +89,20 @@ If I catch myself doing the same annoying thing twice, there’s a good chance i
   <sub>AWS · Azure · Google Cloud · Docker · Kubernetes · Terraform · Git · GitHub Actions</sub>
 </p>
 
-## 🕹️ Scoreboard
+## GitHub activity
 
 [![GitHub contribution streak](https://streak-stats.demolab.com/?user=sanjeyrazor99&theme=vision-friendly-dark&hide_border=true)](https://github.com/sanjeyrazor99)
 
 [Browse my repositories →](https://github.com/sanjeyrazor99?tab=repositories)
+
+## Let’s build something
+
+I’m up for hackathons and open-source projects. Ask me about Python, Java, C++, AI, or data engineering.
+
+[LinkedIn](https://www.linkedin.com/in/sanjeymanian/) · [Email](mailto:maniansanjey@gmail.com)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1020,55:17416C,100:287BB5&amp;height=85&amp;section=footer" alt="" width="100%" />
+</p>
 
 <sub>Technology artwork from <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>.</sub>
