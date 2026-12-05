@@ -1,4 +1,4 @@
-<h1 align="center">Sanjey Manian</h1>
+<h1 align="center">👾 Sanjey Manian</h1>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
 
@@ -14,39 +14,89 @@
 
 ---
 
+## 👾 Select a project
+
+<p align="center">
+  <img src="https://img.shields.io/badge/NHL_Project-205B80?style=for-the-badge" alt="🏒 NHL Project" />
+  <a href="https://datamine.purdue.edu/"><img src="https://img.shields.io/badge/Data_Mine-At_Purdue-955315?style=for-the-badge" alt="⛏️ Data Mine at Purdue" /></a>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/FitsLikeMine-913965?style=for-the-badge" alt="👕 FitsLikeMine" />
+  <a href="https://github.com/Sourpatchdurpy/aMuse-Us"><img src="https://img.shields.io/badge/aMuse_Us-HackTX_2026-167467?style=for-the-badge" alt="🕵️ aMuse Us" /></a>
+</p>
+
+**aMuse Us** · An AI impostor is hiding in the group chat. Can you vote it out? [Play aMuse Us](https://amuse-us.tech)
+
 ## My project backlog starts with a complaint
 
 If I catch myself doing the same annoying thing twice, there’s a good chance it ends up in my project backlog. I’m a CS student at the University of Texas at Dallas, and everyday problems are where most of my ideas start.
 
-| On my desk | In my rabbit holes |
-| --- | --- |
-| AI-powered apps and retrieval-augmented generation (RAG) | What should an AI agent handle on its own? |
-| Data engineering projects | What breaks when a full-stack app gets more traffic? |
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Apps_%26_RAG-167467?style=for-the-badge" alt="AI apps &amp; RAG" />
+  <img src="https://img.shields.io/badge/AI_Agents-913965?style=for-the-badge" alt="AI agents" />
+  <img src="https://img.shields.io/badge/Data_Engineering-205B80?style=for-the-badge" alt="Data engineering &amp; scalable backends" />
+</p>
 
 **Looking for a teammate?** I’m up for hackathons and open-source projects. Ask me about Python, Java, C++, AI, or data engineering.
 
-## What I reach for
+## 🧰 What I reach for
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<p align="center"><strong>Languages</strong><br />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CPP.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GoLang.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Swift.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Bash-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PHP-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Ruby.svg" width="44" height="44" alt="" /><br />
+  <sub>Python · Java · C++ · C# · JavaScript · TypeScript · Go · Rust · Swift · Bash · PHP · Ruby</sub>
+</p>
 
-**AI & data**  
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+<p align="center"><strong>AI & data</strong><br />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PyTorch-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TensorFlow-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/ScikitLearn-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/OpenCV-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kafka.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MongoDB.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="44" height="44" alt="" /><br />
+  <sub>PyTorch · TensorFlow · scikit-learn · OpenCV · Kafka · PostgreSQL · MongoDB · Redis</sub>
+</p>
 
-**Apps & infrastructure**  
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center"><strong>Web & app development</strong><br />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/FastAPI.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TailwindCSS-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Angular-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Flutter-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" width="44" height="44" alt="" /><br />
+  <sub>React · Next.js · Node.js · FastAPI · Tailwind CSS · Angular · Flutter · Figma</sub>
+</p>
 
-## GitHub activity
+<p align="center"><strong>Cloud & developer tools</strong><br />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/AWS-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Azure-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GCP-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Kubernetes.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Terraform-Dark.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="44" height="44" alt="" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="44" height="44" alt="" /><br />
+  <sub>AWS · Azure · Google Cloud · Docker · Kubernetes · Terraform · Git · GitHub Actions</sub>
+</p>
+
+## 🕹️ Scoreboard
 
 [![GitHub contribution streak](https://streak-stats.demolab.com/?user=sanjeyrazor99&theme=vision-friendly-dark&hide_border=true)](https://github.com/sanjeyrazor99)
 
 [Browse my repositories →](https://github.com/sanjeyrazor99?tab=repositories)
+
+<sub>Technology artwork from <a href="https://github.com/tandpfun/skill-icons">Skill Icons</a>.</sub>
