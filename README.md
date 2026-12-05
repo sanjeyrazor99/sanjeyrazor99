@@ -34,29 +34,35 @@ If I catch myself doing the same annoying thing twice, there’s a good chance i
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=F479BE&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=Featured+Projects" alt="Featured Projects" /></h2>
 
-### 🏒 NHL Expected Goals & Goalie Analytics
-
-With the Sports Analytics Club at UT Dallas, I use NHL play-by-play data to estimate the probability of a shot becoming a goal. The model considers location, angle, distance, shot type, rebounds, and rushes. Shot maps show where chances came from, and Goals Saved Above Expected (GSAx) puts a goalie’s performance in context by accounting for the quality of the shots they faced.
-
-**Stack** · Python, pandas, scikit-learn, XGBoost, Streamlit, and Plotly
-
-### ⛏️ The Data Mine · Data pipeline
-
-At [The Data Mine at Purdue](https://datamine.purdue.edu/), I built Python pipelines that collect data from five sources and load it into one database. The pipeline gives the team a single place to query the combined data.
-
-**Stack** · Python, ETL, and SQL
-
-### 👕 FitsLikeMine · Cross-brand sizing
-
-FitsLikeMine starts with your measurements or a shirt you already like. It compares that reference with sizes from other brands, recommends the closest match, and shows where a shirt might feel tighter, roomier, or shorter.
-
-### 🕵️ aMuse Us · Can you spot the AI?
-
-At HackTX 2026, our four-person team built a multiplayer social-deduction game with an AI player in the group chat. Players answer prompts, compare responses, and vote for the person they think is the AI. We used Socket.IO to synchronize the game.
-
-**Stack** · React, TypeScript, Node.js, and Socket.IO
-
-[Source code](https://github.com/Sourpatchdurpy/aMuse-Us) · [Play aMuse Us](https://amuse-us.tech)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./project-titles/nhl.gif" alt="NHL Analytics" width="340" /></h3>
+      <p><strong>NHL Expected Goals &amp; Goalie Analytics</strong></p>
+      <p>At UT Dallas’s Sports Analytics Club, I model shot quality from NHL play-by-play data. The model accounts for location, angle, distance, shot type, rebounds, and rushes. Shot maps and Goals Saved Above Expected (GSAx) show where chances came from and how goalies performed.</p>
+      <p><strong>Stack</strong> · Python, pandas, scikit-learn, XGBoost, Streamlit, and Plotly</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./project-titles/data-mine.gif" alt="The Data Mine" width="340" /></h3>
+      <p><strong>Data pipeline</strong></p>
+      <p>At <a href="https://datamine.purdue.edu/">The Data Mine at Purdue</a>, I built Python pipelines that pull data from five sources into one database, giving the team a single place to query the combined data.</p>
+      <p><strong>Stack</strong> · Python, ETL, and SQL</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./project-titles/fits-like-mine.gif" alt="FitsLikeMine" width="340" /></h3>
+      <p><strong>Cross-brand sizing</strong></p>
+      <p>Start with your measurements or a shirt you already like. FitsLikeMine recommends the closest size across brands and shows where a shirt may feel tighter, roomier, or shorter.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./project-titles/amuse-us.gif" alt="aMuse Us" width="340" /></h3>
+      <p><strong>Multiplayer AI social deduction</strong></p>
+      <p>Our four-person team built this game at HackTX 2026. Answer prompts, compare responses, and vote out the AI in your group chat. Socket.IO keeps rounds in sync.</p>
+      <p><strong>Stack</strong> · React, TypeScript, Node.js, and Socket.IO<br /><a href="https://github.com/Sourpatchdurpy/aMuse-Us">Source code</a> · <a href="https://amuse-us.tech">Play aMuse Us</a></p>
+    </td>
+  </tr>
+</table>
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=9A83FF&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=Tech+Stack" alt="Tech Stack" /></h2>
 
