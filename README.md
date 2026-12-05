@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Al_5ocbJRWk">
-    <img src="./side-a.gif" width="900" alt="Sanjey Manian's Side A. A spinning vinyl record, moving tonearm, and animated equalizer. Open Somewhere to Fly by Kid Cudi and Don Toliver on YouTube." />
+    <img src="./octane-side-a.gif" width="1080" alt="Sanjey Manian's Side A. A spinning vinyl record with ember-orange reflections, speed lines, and an animated equalizer. Open Somewhere to Fly by Kid Cudi and Don Toliver on YouTube." />
   </a>
 </p>
 
@@ -22,7 +22,11 @@
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=FF9474&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=About+Me" alt="About Me" /></h2>
 
-If I catch myself doing the same annoying thing twice, there’s a good chance it ends up in my project backlog. I’m a CS student at the University of Texas at Dallas, and everyday problems are where most of my ideas start.
+If I catch myself doing the same annoying thing twice, there’s a good chance it ends up in my project backlog. I’m a computer science student at UT Dallas. My projects tend to start with a concrete question. Which hockey shots really threaten a goalie? Can a shirt I already own help me pick a size from another brand? Could an AI pass as human in a group chat?
+
+- **AI and retrieval** · I’m exploring how AI apps can pull in relevant context, and when it makes sense to let an agent take the next step.
+- **Data engineering** · I like turning messy source data into something I can query, model, or visualize.
+- **Full-stack software** · I’m interested in what it takes to make a prototype usable, whether that means explaining a size recommendation or keeping a multiplayer round in sync.
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI_Apps_%26_RAG-167467?style=for-the-badge" alt="AI apps &amp; RAG" />
@@ -34,12 +38,33 @@ If I catch myself doing the same annoying thing twice, there’s a good chance i
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=F479BE&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=Featured+Projects" alt="Featured Projects" /></h2>
 
-| Data & sports | Apps & games |
-| :--- | :--- |
-| <img src="https://img.shields.io/badge/%F0%9F%8F%92_NHL_Project-2E679C?style=for-the-badge" alt="🏒 NHL Project" /> | <img src="https://img.shields.io/badge/%F0%9F%91%95_FitsLikeMine-9E3B78?style=for-the-badge" alt="👕 FitsLikeMine" /> |
-| <a href="https://datamine.purdue.edu/"><img src="https://img.shields.io/badge/%E2%9B%8F%EF%B8%8F_Data_Mine-A65A28?style=for-the-badge" alt="⛏️ Data Mine" /></a><br>My work with The Data Mine at Purdue. | <a href="https://github.com/Sourpatchdurpy/aMuse-Us"><img src="https://img.shields.io/badge/%F0%9F%95%B5%EF%B8%8F_aMuse_Us-147A72?style=for-the-badge" alt="🕵️ aMuse Us" /></a><br>An AI impostor is hiding in the group chat. Built at HackTX 2026. · [Play](https://amuse-us.tech) |
+### 🏒 NHL Expected Goals & Goalie Analytics
+
+With the Sports Analytics Club at UT Dallas, I use NHL play-by-play data to estimate the probability of a shot becoming a goal. The model considers location, angle, distance, shot type, rebounds, and rushes. Shot maps show where chances came from, and Goals Saved Above Expected (GSAx) puts a goalie’s performance in context by accounting for the quality of the shots they faced.
+
+**Stack** · Python, pandas, scikit-learn, XGBoost, Streamlit, and Plotly
+
+### ⛏️ The Data Mine · Data pipeline
+
+At [The Data Mine at Purdue](https://datamine.purdue.edu/), I built Python pipelines that collect data from five sources and load it into one database. The pipeline gives the team a single place to query the combined data.
+
+**Stack** · Python, ETL, and SQL
+
+### 👕 FitsLikeMine · Cross-brand sizing
+
+FitsLikeMine starts with your measurements or a shirt you already like. It compares that reference with sizes from other brands, recommends the closest match, and shows where a shirt might feel tighter, roomier, or shorter.
+
+### 🕵️ aMuse Us · Can you spot the AI?
+
+At HackTX 2026, our four-person team built a multiplayer social-deduction game with an AI player in the group chat. Players answer prompts, compare responses, and vote for the person they think is the AI. We used Socket.IO to synchronize the game.
+
+**Stack** · React, TypeScript, Node.js, and Socket.IO
+
+[Source code](https://github.com/Sourpatchdurpy/aMuse-Us) · [Play aMuse Us](https://amuse-us.tech)
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=9A83FF&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=Tech+Stack" alt="Tech Stack" /></h2>
+
+I reach for **Python** for data pipelines and modeling, **TypeScript and React** for interfaces, and **SQL** when I need to bring data from several sources together. These are the languages and tools I use or explore across those projects.
 
 <p align="center"><img src="https://img.shields.io/badge/Languages-7252C7?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="Languages" /><br /><br />
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="44" height="44" alt="" />
@@ -114,7 +139,7 @@ If I catch myself doing the same annoying thing twice, there’s a good chance i
 
 <h2><img src="https://readme-typing-svg.demolab.com?font=Audiowide&amp;size=25&amp;color=F479BE&amp;width=500&amp;height=40&amp;repeat=false&amp;duration=1&amp;pause=999&amp;lines=Let%E2%80%99s+Build+Something" alt="Let’s Build Something" /></h2>
 
-I’m up for hackathons and open-source projects. Ask me about Python, Java, C++, AI, or data engineering.
+I’m up for hackathons and open-source projects, especially sports analytics, AI apps, and tools that save someone a repetitive task. If you’re working on something in that space, tell me what you’re building.
 
 [LinkedIn](https://www.linkedin.com/in/sanjeymanian/) · [Email](mailto:maniansanjey@gmail.com)
 
