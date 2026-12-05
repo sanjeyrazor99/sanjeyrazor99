@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.youtube.com/watch?v=Al_5ocbJRWk">
-    <img src="./octane-side-a.gif" width="1080" alt="Sanjey Manian's Side A. A spinning vinyl record with ember-orange reflections, speed lines, and an animated equalizer. Open Somewhere to Fly by Kid Cudi and Don Toliver on YouTube." />
+    <img src="./octane-console.gif" width="1080" alt="Sanjey Manian's Side A. A spinning vinyl record on a spotlighted monochrome console with an animated tonearm and equalizer. Open Somewhere to Fly by Kid Cudi and Don Toliver on YouTube." />
   </a>
 </p>
 
