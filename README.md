@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./octane-console-xl.gif" width="100%" alt="Sanjey Manian's Side A. A spinning vinyl record on a spotlighted monochrome console with an animated tonearm and equalizer." />
+  <img src="./ocean-console-xl.gif" width="100%" alt="Sanjey Manian's Side A. A spinning vinyl record on a blue and white studio console with an animated tonearm and equalizer." />
 </p>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
