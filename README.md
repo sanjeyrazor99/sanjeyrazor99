@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ocean-sail-banner.gif" width="100%" alt="Sanjey Manian, UT Dallas computer science. A sailboat glides across sunlit blue water." />
+  <img src="./ocean-gull-banner.gif" width="100%" alt="Sanjey Manian, UT Dallas computer science. A gull spreads its wings above sunlit blue water." />
 </p>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
