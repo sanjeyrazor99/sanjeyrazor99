@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ocean-console-xl.gif" width="100%" alt="Sanjey Manian's Side A. A spinning vinyl record on a blue and white studio console with an animated tonearm and equalizer." />
+  <img src="./ocean-sail-banner.gif" width="100%" alt="Sanjey Manian, UT Dallas computer science. A sailboat glides across sunlit blue water." />
 </p>
 
 <p align="center"><strong>Computer Science @ UT Dallas · AI, data, and hackathons</strong></p>
